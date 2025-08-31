@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fae9fb;
+}
+
+.container {
+  max-width: 1050px;
+  width: 100%;
+  background: #fff;
+  border-radius: 12px;
+  margin: 0 20px;
+  box-shadow: 0 5px 10px rgba(0, 0, 0, 0.15);
+}
+
+.container .content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 25px 20px;
+}
+
+.content .image-box {
+  max-width: 55%;
+}
+
+.content .image-box img {
+  width: 100%;
+}
+
+.content .topic {
+  font-size: 22px;
+  font-weight: 500;
+  color: #ba24c2;
+  margin-bottom: 20px;
+}
+
+.content form {
+  width: 40%;
+  margin-right: 30px;
+}
+
+
+.content .input-box {
+  height: 50px;
+  width: 100%;
+  margin: 16px 0;
+  position: relative;
+}
+
+
+.content .message-box {
+  height: 120px;
+  width: 100%;
+  margin: 16px 0;
+  position: relative;
+}
+
+.content .input-box input,
+.content .message-box textarea {
+  width: 100%;
+  height: 100%;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+  padding: 12px 16px;
+  background: #fae9fb;
+  border: 2px solid transparent;
+  resize: none;
+}
+
+.content .input-box input:focus,
+.content .message-box textarea:focus {
+  border-color: #ba24c2;
+  background: #fff;
+}
+
+
+.content label {
+  position: absolute;
+  left: 16px;
+  top: 12px; /* já começa em cima */
+  font-size: 14px;
+  color: #777;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+/* efeito flutuante */
+.content input:focus ~ label,
+.content input:valid ~ label,
+.content textarea:focus ~ label,
+.content textarea:valid ~ label {
+  top: -10px;
+  left: 12px;
+  font-size: 12px;
+  color: #ba24c2;
+  background: #fff;  
+  padding: 0 4px;
+}
+
+.content input[type="submit"] {
+  background: #ba24c2;
+  color: #fff;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.content input[type="submit"]:hover {
+  background: #a020b4;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .container .content {
+    flex-direction: column;   /* faz a imagem ficar em cima, formulário embaixo */
+    align-items: center;
+  }
+
+  .content .image-box {
+    max-width: 80%;
+    margin-bottom: 20px;
+  }
+
+  .content form {
+    width: 90%;
+    margin-right: 0;
+  }
+
+  .content .topic {
+    text-align: center;
+  }
+}
